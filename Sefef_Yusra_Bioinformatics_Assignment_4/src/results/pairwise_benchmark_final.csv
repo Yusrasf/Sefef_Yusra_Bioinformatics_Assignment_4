@@ -1,0 +1,16 @@
+Method,Pair,Length,Avg Time (s),Avg Score
+Needleman-Wunsch,Short (~12),12,0.00025,18.0
+Smith-Waterman,Short (~12),12,0.00032,18.0
+Gotoh (Affine),Short (~12),12,0.00061,18.0
+Banded NW,Short (~12),12,0.0002,18.0
+BLAST-style,Short (~12),12,0.0,N/A
+Needleman-Wunsch,Medium (24),24,0.0007,48.0
+Smith-Waterman,Medium (24),24,0.00079,48.0
+Gotoh (Affine),Medium (24),24,0.0014,48.0
+Banded NW,Medium (24),24,0.0006,48.0
+BLAST-style,Medium (24),24,0.0002,N/A
+Needleman-Wunsch,Long (400),400,0.10988,792.0
+Smith-Waterman,Long (400),400,0.1888,797.0
+Gotoh (Affine),Long (400),400,0.40678,797.0
+Banded NW,Long (400),400,0.20244,792.0
+BLAST-style,Long (400),400,1.33353,N/A

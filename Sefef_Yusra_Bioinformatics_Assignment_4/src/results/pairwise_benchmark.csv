@@ -1,0 +1,21 @@
+Method,Pair,Length,Time(s),Score
+Needleman-Wunsch,Very Short (6),6/6,0.0,3.0
+Smith-Waterman,Very Short (6),6/6,0.0,6.0
+Gotoh (Affine),Very Short (6),6/6,0.00099,3.0
+Banded NW,Very Short (6),6/6,0.0,3.0
+BLAST-style,Very Short (6),6/6,0.0,N/A
+Needleman-Wunsch,Short (14),14/13,0.0,-3.0
+Smith-Waterman,Short (14),14/13,0.0,14.0
+Gotoh (Affine),Short (14),14/13,0.001,0.0
+Banded NW,Short (14),14/13,0.0,-3.0
+BLAST-style,Short (14),14/13,0.0,N/A
+Needleman-Wunsch,Medium (24),24/24,0.001,48.0
+Smith-Waterman,Medium (24),24/24,0.0,48.0
+Gotoh (Affine),Medium (24),24/24,0.00229,48.0
+Banded NW,Medium (24),24/24,0.0,48.0
+BLAST-style,Medium (24),24/24,0.001,N/A
+Needleman-Wunsch,Long (200) - With Mutation,200/200,0.0421,397.0
+Smith-Waterman,Long (200) - With Mutation,200/200,0.07275,397.0
+Gotoh (Affine),Long (200) - With Mutation,200/200,0.12152,397.0
+Banded NW,Long (200) - With Mutation,200/200,0.0341,397.0
+BLAST-style,Long (200) - With Mutation,200/200,0.17035,N/A
